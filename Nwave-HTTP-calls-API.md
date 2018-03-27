@@ -1,5 +1,5 @@
 # HTTP(S)-calls technology description
-HTTP(S)-calls is the method of data transfer between to computers in the Internet. All you need for receive data by HTTP/HTTPS call is a server connected to the Internet and simple HTTP-application, which can process standard HTTP-requests. Nwave-API supports all most useable features of HTTP/HTTPS call technology. 
+HTTP(S)-calls is the method of data transfer between to computers in the Internet. All you need for receive data by HTTP/HTTPS call is a server connected to the Internet and simple HTTP-application, which can process standard HTTP-requests. [Nwave-API](https://nwave.io/parking-software/) supports all most useable features of HTTP/HTTPS call technology. 
 ## HTTP-requests
 HTTP/HTTPS-request is request from Nwave server to client's server. Client can receive data by one of three methods also Nwave-API supports customization of request path, request arguments, HTTP-headers and request body.
 ## Request methods
