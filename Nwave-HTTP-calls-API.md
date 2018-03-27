@@ -125,7 +125,7 @@ You can get decimal value of second byte of message payload:
 ```
 {int(data[2:4], 16)}
 ```
-### Parking status getting
+### Receiving [parking space sensor](https://nwave.io/smart-parking-sensor/) status
 Parking status is placed in low bit in second byte. You can get value of parking status with using of this code:
 ```
 {int(data[2:4],16)) & 1}
